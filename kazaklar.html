@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIT GIT | Kazaklar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="ust_kisim">
+        <a href="index.html" style="text-decoration: none;"><span class="ana_logo">GIT GIT </span></a>
+        <label for="arama_cubugu"> Ürün Ara</label>
+        <input type="search" id="arama_cubugu" placeholder="Ürün, kategori veya marka ara" >
+       <a  href="kayitol.html" class="kayit_linki">👤 Giriş yap / Kayıt ol </a> <button type="button" id="tema_butonu">🌙</button> 🛒
+    </header>
+    <main><form>
+        <div class="sayfa_duzeni">
+        <aside class="filtreleme_alani" style="max-height: 75vh; overflow-y: auto; padding-right:8px ;">
+            <fieldset style="border: 1px solid #6b1d2f; border-radius: 6px; padding: 10px; margin-bottom: 12px;">
+                    <legend style="font-weight: bold; padding: 0 6px;">Beden</legend> <br>
+            <input type="search" placeholder=" 🔍 Filtrele" style="border-radius: 5px; border: 1px solid #6b1d2f;"><br><br>
+           🔥 Popüler Filtreler<br>
+           <label style="display: flex; align-items: center; margin-top: 8px;"><input type="checkbox" value="s">S</label><br>
+           <label style="display: flex; align-items: center;"><input type="checkbox" value="m">M</label><br>
+           <span style="color: #6b7280;" >Tümü</span>
+            <label style="display: flex; align-items: center; margin-top: 8px;"><input type="checkbox" value="xs">XS </label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="s">S </label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="m">M </label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="l">L </label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="xl">XL </label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="2xl">2XL </label><br></fieldset>
+            <fieldset style="border: 1px solid #6b1d2f; border-radius: 6px; padding: 10px; margin-bottom: 12px;">
+            <legend style="font-weight: bold; padding: 0 6px;">Yaka Stili</legend><br>
+            <input type="search" placeholder=" 🔍 Filtrele" style="border-radius: 5px; border: 1px solid #6b1d2f;"><br><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Bisiklet Yaka">Bisiklet Yaka</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Dik Yaka">Dik Yaka</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Klasik Yaka">Klasik Yaka</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Polo Yaka">Polo Yaka</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="V Yaka">V Yaka</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Düz Yaka">Düz Yaka </label><br></fieldset>
+            <fieldset style="border: 1px solid #6b1d2f; border-radius: 6px; padding: 10px; margin-bottom: 12px;">
+            <legend style="font-weight: bold; padding: 0 6px;">🎨Renk</legend><br>
+            <input type="search" placeholder=" 🔍 Filtrele" style="border-radius: 5px; border: 1px solid #6b1d2f;"><br><br>
+            🔥 Popüler Filtreler<br>
+            <label style="display: flex; align-items: center; margin-top: 8px;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: red; margin: 0 5px; display: inline-block;"></span>Kırmızı</label><br>
+            <label style="display: flex; align-items: center; "><input type="checkbox" value="Siyah"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: black; margin: 0 5px; display: inline-block;"></span>Siyah</label><br>
+            <span style="color: #6b7280;" >Tümü</span>
+            <label style="display: flex; align-items: center; margin-top: 8px;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: green; margin: 0 5px; display: inline-block;"></span>Yeşil</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: gray; margin: 0 5px; display: inline-block;"></span>Gri</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: blue; margin: 0 5px; display: inline-block;"></span>Mavi</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color:  #1e3a8a ;margin: 0 5px; display: inline-block;"></span>Lacivert</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: yellow; margin: 0 5px; display: inline-block;"></span>Sarı</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: purple; margin: 0 5px; display: inline-block;"></span>Mor</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: white; margin: 0 5px; display: inline-block;"></span>Beyaz</label><br>
+            <label style="display: flex; align-items: center;"><input type="checkbox" value="Kırmızı"><span style="width: 12px; height: 12px; border-radius: 50%; background-color: #f3e5ab; margin: 0 5px; display: inline-block;"></span>Krem</label><br></fieldset>
+            <fieldset style="border: 1px solid #6b1d2f; border-radius: 6px; padding: 10px; margin-bottom: 12px;">
+            <legend style="font-weight: bold; padding: 0 6px;">Fiyat Aralığı</legend><br>
+            <div style="display: flex; gap: 6px; margin-top: 8px; margin-bottom: 8px;">
+             <input type="text" inputmode="numeric" placeholder="En az" style="width: 75px; min-width: 0; border-radius: 5px; border: 1px solid #6b1d2f; padding: 4px 6px;">
+             <input type="text" inputmode="numeric" placeholder="En çok" style="width: 75px; min-width: 0; border-radius: 5px; border: 1px solid #6b1d2f; padding: 4px 6px;">
+             <button type="button" id="fiyat_arama">🔍</button></div>
+             <label  style="display:flex; align-items: center; margin-bottom: 2px;"><input type="radio" name="fiyat_araligi" value="100-800 TL">100-800 TL</label><br>
+             <label  style="display:flex; align-items: center; margin-bottom: 2px;"><input type="radio" name="fiyat_araligi" value="800-3700 TL">800-3700 TL</label><br>
+             <label  style="display:flex; align-items: center; margin-bottom: 2px;"><input type="radio" name="fiyat_araligi" value="3700-7600 TL">3700-7600 TL</label><br>
+             <label  style="display:flex; align-items: center; margin-bottom: 2px;"><input type="radio" name="fiyat_araligi" value="7600-14600 TL">7600-14600 TL</label><br>
+
+        </fieldset>
+        </aside>
+        <section style="flex: 1; display: flex; flex-wrap: wrap; gap: 16px; align-content: flex-start;">
+           <a href="bordo_kazak.html" style="text-decoration: none; color: inherit;"><div style="width: 220px; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; background-color: #fff;">
+            <img src="Resimler/Kategori/Kazaklar/bordokazakkapak.jpeg" alt="Bordo Kazak" style="width: 100%; height: 260px; object-fit:cover ; border-radius: 6px;">
+            <h4 style="margin:8px 0 4px; font-size: 12px; color: #6b7280; text-align: center;">Bordo Bisiklet Yaka Kazak </h4>
+            <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; text-align: center;">Bordo • Bisiklet Yaka</p> 
+            <div style="text-align: center;">
+            <div style="font-weight: bold; color: #6b1d2f; margin-bottom: 6px;">749,90 TL</div></a>
+            <button type="button" style="width: 100%; background-color: #6b1d2f; color: white; border: none; border-radius: 5px; padding: 5px 10px; cursor: pointer;">Sepete Ekle</button>
+            </div>  
+            </div>
+            <a href="yesil_kazak.html" style="text-decoration: none; color: inherit;">
+            <div style="width: 220px; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; background-color: #fff;">
+            <img src="Resimler/Kategori/Kazaklar/yesil_kazak/yesilkazakkapak.jpeg"  alt="Yağ Yeşili Kazak" style="width: 100%; height: 260px; object-fit: cover; border-radius: 6px;">
+            <h4 style="margin: 8px 0 4px; font-size: 12px; color: #6b7280; text-align: center;">Yağ Yeşili Şallı Triko Kazak</h4>
+            <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; text-align: center;">Yeşil • Şallı Yaka</p>
+            <div style="text-align: center;">
+            <div style="font-weight: bold; color: #6b1d2f; margin-bottom: 6px;">639,00 TL</div></a>
+            <button type="button" style="width: 100%; background-color: #6b1d2f; color: white; border: none; border-radius: 5px; padding: 5px 10px; cursor: pointer;">Sepete Ekle</button>
+            </div>
+             </div>
+               <a href="kirmizi_kazak.html" style="text-decoration: none; color: inherit;">
+            <div style="width: 220px; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; background-color: #fff;">
+            <img src="Resimler/Kategori/Kazaklar/kirmizi_kazak/kirimizikazakkapak.jpeg"  alt="Kırmızı Polo Yaka Örgü Kazak" style="width: 100%; height: 260px; object-fit: cover; border-radius: 6px;">
+            <h4 style="margin: 8px 0 4px; font-size: 12px; color: #6b7280; text-align: center;">Kırmızı Polo Yaka Örgü Kazak</h4>
+            <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; text-align: center;">Kırmızı • Polo Yaka</p>
+            <div style="text-align: center;">
+            <div style="font-weight: bold; color: #6b1d2f; margin-bottom: 6px;">669,00 TL</div></a>
+            <button type="button" style="width: 100%; background-color: #6b1d2f; color: white; border: none; border-radius: 5px; padding: 5px 10px; cursor: pointer;">Sepete Ekle</button>
+            </div>
+             </div>
+               <a href="siyah_kazak.html" style="text-decoration: none; color: inherit;">
+            <div style="width: 220px; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; background-color: #fff;">
+            <img src="Resimler/Kategori/Kazaklar//siyahkazak/kapak.jpeg" alt="Siyah Geniş Kalıp Triko Kazak" style="width: 100%; height: 260px; object-fit: cover; border-radius: 6px;">
+            <h4 style="margin: 8px 0 4px; font-size: 12px; color: #6b7280; text-align: center;">Siyah Geniş Kalıp Triko Kazak</h4>
+            <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; text-align: center;">Siyah • Dik Yaka</p>
+            <div style="text-align: center;">
+            <div style="font-weight: bold; color: #6b1d2f; margin-bottom: 6px;">1332,00 TL</div></a>
+            <button type="button" style="width: 100%; background-color: #6b1d2f; color: white; border: none; border-radius: 5px; padding: 5px 10px; cursor: pointer;">Sepete Ekle</button>
+            </div>
+             </div>
+
+        </section>
+        </div>
+        </form>        
+    </main>
+    <footer class="alt_kisim">
+    <div class="alt_icerik">
+        <div class="alt_sutun">
+            <span class="ana_logo">GIT GIT</span>
+            <p>Modern ve zamansız günlük giyim koleksiyonu.</p>
+        </div>
+
+        <div class="alt_sutun">
+            <h4>Hızlı Bağlantılar</h4>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="kazaklar.html">Kazak Koleksiyonu</a>
+            <a href="sweatshirtler.html">Sweatshirt Koleksiyonu</a>
+            <a href="jeans.html">Jeans Koleksiyonu</a>
+            <a href="canta.html">Çanta Koleksiyonu</a>
+            <a href="kayitol.html">Giriş Yap / Kayıt Ol</a>
+        </div>
+
+        <div class="alt_sutun">
+            <h4>İletişim</h4>
+            <p>E-posta: destek@gitgit.com</p>
+            <p>İstanbul, Türkiye</p>
+        </div>
+    </div>
+
+    <div class="telif_alani">
+        <p>© 2026 GIT GIT. Tüm hakları saklıdır.</p>
+    </div>
+</footer>
+
+</body>
+</html>

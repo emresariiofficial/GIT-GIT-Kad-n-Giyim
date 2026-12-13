@@ -1,0 +1,329 @@
+*{
+    box-sizing: border-box;
+}
+.ana_logo{
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 2px;
+      color: #111827;
+}
+.ust_kisim{
+    align-items: center;
+    gap: 20px;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+#arama_cubugu{
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    flex: 1;
+    padding: 8px 12px;
+}
+.kayit_linki:hover{
+    white-space: nowrap;
+    text-decoration: none;
+    color: #6b1d2f;
+ 
+}
+.kayit_linki{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none; color: #111827;
+    white-space: nowrap;
+}
+body.koyu_tema {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+body.koyu_tema a,
+body.koyu_tema .ana_logo,
+body.koyu_tema .kayit_linki {
+    color: #f9fafb;
+}
+#tema_butonu {
+    border-radius: 10px;
+    padding: 6px 10px;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+.kategori_alani{
+    justify-content: center;
+    max-width: 1200px;
+    margin: 30px   auto;
+    padding: 0 16px;
+    display: flex;
+    gap: 20px;
+}
+.kategori_alani{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 16px;
+    display: flex;
+    gap: 20px;
+}
+.kategori_kutulari{
+    border: 2px solid #6b1d2f;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 16px;
+    text-decoration: none;
+    color: #111827;
+    font-weight: bold;
+}
+.kategori_img{
+    width: 120px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+body.koyu_tema .kategori_kutulari {
+    color: #f9fafb;
+}
+.sayfa_duzeni{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+.filtreleme_alani{
+    width: 260px;
+}
+.urunler_alani{
+    flex: 1;
+    display: flex;
+    gap: 16px;
+}
+.alt_kisim {
+    border-top: 2px solid #6b1d2f;
+    margin-top: 60px;
+    padding-top: 32px;
+    color: #111827;
+}
+
+.alt_icerik {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.alt_sutun {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.alt_sutun h4 {
+    margin: 0 0 6px 0;
+    color: #6b1d2f;
+}
+
+.alt_sutun a {
+    text-decoration: none;
+    color: #111827;
+}
+
+.alt_sutun a:hover {
+    color: #6b1d2f;
+}
+
+.telif_alani {
+    max-width: 1200px;
+    margin: 24px auto 0 auto;
+    padding: 16px;
+    border-top: 1px solid #cbd5e1;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Koyu Tema Uyumu */
+body.koyu_tema .alt_kisim,
+body.koyu_tema .alt_sutun a {
+    color: #f9fafb;
+}
+
+body.koyu_tema .alt_sutun h4 {
+    color: #f43f5e;
+}
+#fiyat_arama{ border-radius: 10px;
+    padding: 6px 10px;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+.giris {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+.giris_kutusu {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.giris_kutusu h2 {
+    margin: 0 0 18px;
+    font-size: 20px;
+    color: #111827;
+}
+
+.alan {
+    margin-bottom: 12px;
+}
+
+.alan label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+    color: #111827;
+}
+
+.alan input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.uye_ol_satiri {
+    text-align: right;
+    margin-top: -4px;
+    margin-bottom: 14px;
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.uye_ol_satiri a {
+    color: #9ca3af;
+    text-decoration: underline;
+}
+
+.giris_btn {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #6b1d2f;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.gmail_btn {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: #ffffff;
+    color: #111827;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.telefon_satiri {
+    display: flex;
+    gap: 8px;
+}
+
+.telefon_satiri #alan_kodu {
+    width: 115px;
+    flex-shrink: 0;
+    padding: 10px 6px;
+}
+
+.telefon_satiri #telefon_no {
+    flex: 1;
+    min-width: 0;
+}
+.onay_kutulari {
+    margin-bottom: 12px;
+}
+
+.onay_satiri {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #4b5563;
+    cursor: pointer;
+}
+
+.onay_satiri input[type="checkbox"] {
+    margin-top: 2px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.onay_satiri a,
+.yasal_not a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.yasal_not {
+    margin: 0 0 14px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #6b7280;
+}
+.avantaj_alani {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 14px 16px 20px;
+    background-color: #6b1d2f;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: #ffffff;
+}
+
+.avantaj_ust {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-weight: 600;
+}
+
+.avantaj_kutulari {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.avantaj_kutulari .kategori_kutulari {
+    background-color: #ffffff;
+    color: #111827;
+}
+.avantaj_kutulari a,
+body.koyu_tema .avantaj_kutulari a,
+body.koyu_tema .avantaj_kutulari .kategori_kutulari,
+body.koyu_tema .avantaj_kutulari .kategori_kutulari span {
+    color: #111827;
+}

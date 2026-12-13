@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIT GIT | Kayıt Ol</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body style="min-height: 100vh; margin: 0; display: flex; flex-direction: column;">
+    <header class="ust_kisim">
+        <a href="index.html" style="text-decoration: none;"><span class="ana_logo">GIT GIT </span></a>
+        <label for="arama_cubugu"> Ürün Ara</label>
+        <input type="search" id="arama_cubugu" placeholder="Ürün, kategori veya marka ara" >
+       <a  href="kayitol.html" class="kayit_linki">👤 Giriş yap / Kayıt ol </a> <button type="button" id="tema_butonu">🌙</button> 🛒
+    </header>
+    <main class="giris">
+        <form class="giris_kutusu" action="#" method="post">
+            <h2>Üye Ol</h2>
+            <div class="alan">
+                <label for="ad_soyad">Ad Soyad</label>
+                <input type="text" id="ad_soyad" name="ad_soyad" placeholder="Adınız Soyadınız" required>
+            </div>
+            <div class="alan">
+                <label for="eposta">E-Posta</label>
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+            </div>
+            <div class="alan">
+                <label for="sifre">Şifre</label>
+                <input type="password" id="sifre" name="sifre" placeholder="Şifreniz" required>
+            </div>
+            <div class="alan">
+                <label for="cinsiyet">Cinsiyet</label>
+                <select id="cinsiyet" name="cinsiyet" required>
+                    <option value="">Seçiniz</option>
+                    <option value="kadin">Kadın</option>
+                    <option value="erkek">Erkek</option>
+                    <option value="diger">Belirtmek istemiyorum</option>
+                </select>
+            </div>
+            <div class="alan">
+    <label for="telefon_no">Cep Telefonu</label>
+    <div class="telefon_satiri">
+        <select id="alan_kodu" name="alan_kodu" aria-label="Ülke Alan Kodu" required>
+            <option value="+90" selected>TR (+90)</option>
+            <option value="+93">AF (+93) Afganistan</option>
+            <option value="+49">DE (+49) Almanya</option>
+            <option value="+1">US (+1) ABD / Kanada</option>
+            <option value="+376">AD (+376) Andorra</option>
+            <option value="+244">AO (+244) Angola</option>
+            <option value="+54">AR (+54) Arjantin</option>
+            <option value="+355">AL (+355) Arnavutluk</option>
+            <option value="+61">AU (+61) Avustralya</option>
+            <option value="+43">AT (+43) Avusturya</option>
+            <option value="+994">AZ (+994) Azerbaycan</option>
+            <option value="+973">BH (+973) Bahreyn</option>
+            <option value="+880">BD (+880) Bangladeş</option>
+            <option value="+32">BE (+32) Belçika</option>
+            <option value="+229">BJ (+229) Benin</option>
+            <option value="+375">BY (+375) Belarus</option>
+            <option value="+971">AE (+971) Birleşik Arap Emirlikleri</option>
+            <option value="+44">GB (+44) Birleşik Krallık</option>
+            <option value="+591">BO (+591) Bolivya</option>
+            <option value="+387">BA (+387) Bosna-Hersek</option>
+            <option value="+267">BW (+267) Botsvana</option>
+            <option value="+55">BR (+55) Brezilya</option>
+            <option value="+673">BN (+673) Brunei</option>
+            <option value="+359">BG (+359) Bulgaristan</option>
+            <option value="+226">BF (+226) Burkina Faso</option>
+            <option value="+257">BI (+257) Burundi</option>
+            <option value="+975">BT (+975) Butan</option>
+            <option value="+238">CV (+238) Cabo Verde</option>
+            <option value="+213">DZ (+213) Cezayir</option>
+            <option value="+253">DJ (+253) Cibuti</option>
+            <option value="+235">TD (+235) Çad</option>
+            <option value="+420">CZ (+420) Çekya</option>
+            <option value="+86">CN (+86) Çin</option>
+            <option value="+45">DK (+45) Danimarka</option>
+            <option value="+243">CD (+243) Demokratik Kongo Cumhuriyeti</option>
+            <option value="+670">TL (+670) Doğu Timor</option>
+            <option value="+593">EC (+593) Ekvador</option>
+            <option value="+240">GQ (+240) Ekvator Ginesi</option>
+            <option value="+503">SV (+503) El Salvador</option>
+            <option value="+62">ID (+62) Endonezya</option>
+            <option value="+291">ER (+291) Eritre</option>
+            <option value="+374">AM (+374) Ermenistan</option>
+            <option value="+372">EE (+372) Estonya</option>
+            <option value="+268">SZ (+268) Esvatini</option>
+            <option value="+251">ET (+251) Etiyopya</option>
+            <option value="+212">MA (+212) Fas</option>
+            <option value="+679">FJ (+679) Fiji</option>
+            <option value="+225">CI (+225) Fildişi Sahili</option>
+            <option value="+63">PH (+63) Filipinler</option>
+            <option value="+970">PS (+970) Filistin</option>
+            <option value="+358">FI (+358) Finlandiya</option>
+            <option value="+33">FR (+33) Fransa</option>
+            <option value="+241">GA (+241) Gabon</option>
+            <option value="+220">GM (+220) Gambiya</option>
+            <option value="+233">GH (+233) Gana</option>
+            <option value="+224">GN (+224) Gine</option>
+            <option value="+245">GW (+245) Gine-Bissau</option>
+            <option value="+502">GT (+502) Guatemala</option>
+            <option value="+592">GY (+592) Guyana</option>
+            <option value="+27">ZA (+27) Güney Afrika</option>
+            <option value="+82">KR (+82) Güney Kore</option>
+            <option value="+211">SS (+211) Güney Sudan</option>
+            <option value="+995">GE (+995) Gürcistan</option>
+            <option value="+509">HT (+509) Haiti</option>
+            <option value="+91">IN (+91) Hindistan</option>
+            <option value="+385">HR (+385) Hırvatistan</option>
+            <option value="+31">NL (+31) Hollanda</option>
+            <option value="+504">HN (+504) Honduras</option>
+            <option value="+964">IQ (+964) Irak</option>
+            <option value="+98">IR (+98) İran</option>
+            <option value="+353">IE (+353) İrlanda</option>
+            <option value="+34">ES (+34) İspanya</option>
+            <option value="+972">IL (+972) İsrail</option>
+            <option value="+46">SE (+46) İsveç</option>
+            <option value="+41">CH (+41) İsviçre</option>
+            <option value="+39">IT (+39) İtalya</option>
+            <option value="+354">IS (+354) İzlanda</option>
+            <option value="+81">JP (+81) Japonya</option>
+            <option value="+855">KH (+855) Kamboçya</option>
+            <option value="+237">CM (+237) Kamerun</option>
+            <option value="+974">QA (+974) Katar</option>
+            <option value="+7">KZ (+7) Kazakistan / Rusya</option>
+            <option value="+254">KE (+254) Kenya</option>
+            <option value="+357">CY (+357) Kıbrıs</option>
+            <option value="+996">KG (+996) Kırgızistan</option>
+            <option value="+57">CO (+57) Kolombiya</option>
+            <option value="+269">KM (+269) Komorlar</option>
+            <option value="+242">CG (+242) Kongo</option>
+            <option value="+383">XK (+383) Kosova</option>
+            <option value="+506">CR (+506) Kosta Rika</option>
+            <option value="+965">KW (+965) Kuveyt</option>
+            <option value="+850">KP (+850) Kuzey Kore</option>
+            <option value="+389">MK (+389) Kuzey Makedonya</option>
+            <option value="+53">CU (+53) Küba</option>
+            <option value="+856">LA (+856) Laos</option>
+            <option value="+266">LS (+266) Lesotho</option>
+            <option value="+371">LV (+371) Letonya</option>
+            <option value="+231">LR (+231) Liberya</option>
+            <option value="+218">LY (+218) Libya</option>
+            <option value="+423">LI (+423) Lihtenştayn</option>
+            <option value="+370">LT (+370) Litvanya</option>
+            <option value="+961">LB (+961) Lübnan</option>
+            <option value="+352">LU (+352) Lüksemburg</option>
+            <option value="+36">HU (+36) Macaristan</option>
+            <option value="+261">MG (+261) Madagaskar</option>
+            <option value="+265">MW (+265) Malavi</option>
+            <option value="+960">MV (+960) Maldivler</option>
+            <option value="+60">MY (+60) Malezya</option>
+            <option value="+223">ML (+223) Mali</option>
+            <option value="+356">MT (+356) Malta</option>
+            <option value="+230">MU (+230) Mauritius</option>
+            <option value="+52">MX (+52) Meksika</option>
+            <option value="+20">EG (+20) Mısır</option>
+            <option value="+976">MN (+976) Moğolistan</option>
+            <option value="+373">MD (+373) Moldova</option>
+            <option value="+377">MC (+377) Monako</option>
+            <option value="+222">MR (+222) Moritanya</option>
+            <option value="+258">MZ (+258) Mozambik</option>
+            <option value="+95">MM (+95) Myanmar</option>
+            <option value="+264">NA (+264) Namibya</option>
+            <option value="+977">NP (+977) Nepal</option>
+            <option value="+227">NE (+227) Nijer</option>
+            <option value="+234">NG (+234) Nijerya</option>
+            <option value="+505">NI (+505) Nikaragua</option>
+            <option value="+47">NO (+47) Norveç</option>
+            <option value="+236">CF (+236) Orta Afrika Cumhuriyeti</option>
+            <option value="+998">UZ (+998) Özbekistan</option>
+            <option value="+92">PK (+92) Pakistan</option>
+            <option value="+507">PA (+507) Panama</option>
+            <option value="+675">PG (+675) Papua Yeni Gine</option>
+            <option value="+595">PY (+595) Paraguay</option>
+            <option value="+51">PE (+51) Peru</option>
+            <option value="+48">PL (+48) Polonya</option>
+            <option value="+351">PT (+351) Portekiz</option>
+            <option value="+40">RO (+40) Romanya</option>
+            <option value="+250">RW (+250) Ruanda</option>
+            <option value="+378">SM (+378) San Marino</option>
+            <option value="+221">SN (+221) Senegal</option>
+            <option value="+248">SC (+248) Seyşeller</option>
+            <option value="+381">RS (+381) Sırbistan</option>
+            <option value="+232">SL (+232) Sierra Leone</option>
+            <option value="+65">SG (+65) Singapur</option>
+            <option value="+421">SK (+421) Slovakya</option>
+            <option value="+386">SI (+386) Slovenya</option>
+            <option value="+252">SO (+252) Somali</option>
+            <option value="+94">LK (+94) Sri Lanka</option>
+            <option value="+249">SD (+249) Sudan</option>
+            <option value="+597">SR (+597) Surinam</option>
+            <option value="+963">SY (+963) Suriye</option>
+            <option value="+966">SA (+966) Suudi Arabistan</option>
+            <option value="+56">CL (+56) Şili</option>
+            <option value="+992">TJ (+992) Tacikistan</option>
+            <option value="+255">TZ (+255) Tanzanya</option>
+            <option value="+66">TH (+66) Tayland</option>
+            <option value="+886">TW (+886) Tayvan</option>
+            <option value="+228">TG (+228) Togo</option>
+            <option value="+216">TN (+216) Tunus</option>
+            <option value="+993">TM (+993) Türkmenistan</option>
+            <option value="+256">UG (+256) Uganda</option>
+            <option value="+380">UA (+380) Ukrayna</option>
+            <option value="+968">OM (+968) Umman</option>
+            <option value="+598">UY (+598) Uruguay</option>
+            <option value="+962">JO (+962) Ürdün</option>
+            <option value="+58">VE (+58) Venezuela</option>
+            <option value="+84">VN (+84) Vietnam</option>
+            <option value="+967">YE (+967) Yemen</option>
+            <option value="+64">NZ (+64) Yeni Zelanda</option>
+            <option value="+30">GR (+30) Yunanistan</option>
+            <option value="+260">ZM (+260) Zambiya</option>
+            <option value="+263">ZW (+263) Zimbabve</option>
+        </select>
+        <input type="tel" id="telefon_no" name="telefon_no" inputmode="numeric" step="1" pattern="\d+" placeholder="5XX XXX XX XX" maxlength="10" required>
+    </div>
+</div>
+            <div class="alan">
+                <label for="dogum_tarihi">Doğum Tarihi</label>
+                <input type="date" id="dogum_tarihi" name="dogum_tarihi" required>
+            </div>
+            <div class="uye_ol_satiri">
+                <span>Zaten üye misin?</span> <a href="kayitol.html">Giriş Yap</a>
+            </div>
+            <div class="onay_kutulari">
+                <label class="onay_satiri">
+                    <input type="checkbox" name="acik_riza">
+                    <span>Tarafıma avantajlı tekliflerin sunulabilmesi amacıyla kişisel verilerimin işlenmesine ve paylaşılmasına <a href="#">açık rıza</a> veriyorum.</span>
+                </label>
+                <label class="onay_satiri">
+                    <input type="checkbox" name="elektronik_ileti">
+                    <span><a href="#">Tarafıma elektronik ileti gönderilmesini kabul ediyorum.</a></span>
+                </label>
+                <label class="onay_satiri">
+                    <input type="checkbox" name="aydinlatma_metni" required>
+                    <span>Kişisel verilerimin işlenmesine yönelik <a href="#">Aydınlatma Metni</a>'ni okudum ve anladım.</span>
+                </label>
+            </div>
+            <p class="yasal_not">
+                Hesap oluşturarak <a href="#">Kullanım Koşulları</a>'nı kabul etmiş olursunuz.<br>
+                Lütfen platformumuzun <a href="#">Gizlilik Politikası</a>'nı okuyun.
+            </p>
+            <button type="submit" class="giris_btn">Üye Ol</button>
+            <button type="button" class="gmail_btn" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.5-1.14 2.77-2.4 3.62v3.01h3.88c2.27-2.09 3.54-5.17 3.54-9.37z"/>
+                    <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.01c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.26v3.11C3.23 21.3 7.28 24 12 24z"/>
+                    <path fill="#FBBC05" d="M5.28 14.28c-.24-.72-.38-1.49-.38-2.28s.14-1.56.38-2.28V6.61H1.26C.46 8.21 0 10.05 0 12s.46 3.79 1.26 5.39l4.02-3.11z"/>
+                    <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.28 0 3.23 2.7 1.26 6.61l4.02 3.11c.95-2.85 3.6-4.97 6.72-4.97z"/>
+                </svg>
+                <span>Google ile devam et</span>
+            </button>
+        </form>
+    </main>
+    <footer class="alt_kisim">
+    <div class="alt_icerik">
+        <div class="alt_sutun">
+            <span class="ana_logo">GIT GIT</span>
+            <p>Modern ve zamansız günlük giyim koleksiyonu.</p>
+        </div>
+
+        <div class="alt_sutun">
+            <h4>Hızlı Bağlantılar</h4>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="kazaklar.html">Kazak Koleksiyonu</a>
+            <a href="sweatshirtler.html">Sweatshirt Koleksiyonu</a>
+            <a href="jeans.html">Jeans Koleksiyonu</a>
+            <a href="canta.html">Çanta Koleksiyonu</a>
+            <a href="kayitol.html">Giriş Yap / Kayıt Ol</a>
+        </div>
+
+        <div class="alt_sutun">
+            <h4>İletişim</h4>
+            <p>E-posta: destek@gitgit.com</p>
+            <p>İstanbul, Türkiye</p>
+        </div>
+    </div>
+
+    <div class="telif_alani">
+        <p>© 2026 GIT GIT. Tüm hakları saklıdır.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>
