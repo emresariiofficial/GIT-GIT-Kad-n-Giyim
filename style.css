@@ -1,13 +1,20 @@
-*{
+* {
     box-sizing: border-box;
 }
-.ana_logo{
+
+html,
+body {
+    overflow-x: clip;
+}
+
+.ana_logo {
     font-size: 24px;
     font-weight: 500;
     letter-spacing: 2px;
-      color: #111827;
+    color: #111827;
 }
-.ust_kisim{
+
+.ust_kisim {
     align-items: center;
     gap: 20px;
     display: flex;
@@ -15,25 +22,29 @@
     margin: 0 auto;
     padding: 0 16px;
 }
-#arama_cubugu{
+
+#arama_cubugu {
     border-radius: 6px;
     border: 1px solid #cbd5e1;
     flex: 1;
     padding: 8px 12px;
 }
-.kayit_linki:hover{
+
+.kayit_linki:hover {
     white-space: nowrap;
     text-decoration: none;
     color: #6b1d2f;
- 
 }
-.kayit_linki{
+
+.kayit_linki {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    text-decoration: none; color: #111827;
+    text-decoration: none;
+    color: #111827;
     white-space: nowrap;
 }
+
 body.koyu_tema {
     background-color: #111827;
     color: #f9fafb;
@@ -44,6 +55,7 @@ body.koyu_tema .ana_logo,
 body.koyu_tema .kayit_linki {
     color: #f9fafb;
 }
+
 #tema_butonu {
     border-radius: 10px;
     padding: 6px 10px;
@@ -51,22 +63,17 @@ body.koyu_tema .kayit_linki {
     background-color: transparent;
     border: none;
 }
-.kategori_alani{
+
+.kategori_alani {
     justify-content: center;
-    max-width: 1200px;
-    margin: 30px   auto;
-    padding: 0 16px;
-    display: flex;
-    gap: 20px;
-}
-.kategori_alani{
     max-width: 1200px;
     margin: 30px auto;
     padding: 0 16px;
     display: flex;
     gap: 20px;
 }
-.kategori_kutulari{
+
+.kategori_kutulari {
     border: 2px solid #6b1d2f;
     border-radius: 12px;
     display: flex;
@@ -78,16 +85,19 @@ body.koyu_tema .kayit_linki {
     color: #111827;
     font-weight: bold;
 }
-.kategori_img{
+
+.kategori_img {
     width: 120px;
     height: 140px;
     object-fit: contain;
     margin-bottom: 12px;
 }
+
 body.koyu_tema .kategori_kutulari {
     color: #f9fafb;
 }
-.sayfa_duzeni{
+
+.sayfa_duzeni {
     max-width: 1200px;
     margin: 30px auto;
     padding: 0 16px;
@@ -95,14 +105,17 @@ body.koyu_tema .kategori_kutulari {
     align-items: flex-start;
     gap: 24px;
 }
-.filtreleme_alani{
+
+.filtreleme_alani {
     width: 260px;
 }
-.urunler_alani{
+
+.urunler_alani {
     flex: 1;
     display: flex;
     gap: 16px;
 }
+
 .alt_kisim {
     border-top: 2px solid #6b1d2f;
     margin-top: 60px;
@@ -158,12 +171,15 @@ body.koyu_tema .alt_sutun a {
 body.koyu_tema .alt_sutun h4 {
     color: #f43f5e;
 }
-#fiyat_arama{ border-radius: 10px;
+
+#fiyat_arama {
+    border-radius: 10px;
     padding: 6px 10px;
     cursor: pointer;
     background-color: transparent;
     border: none;
 }
+
 .giris {
     flex: 1;
     display: flex;
@@ -245,6 +261,7 @@ body.koyu_tema .alt_sutun h4 {
     font-weight: 500;
     cursor: pointer;
 }
+
 .telefon_satiri {
     display: flex;
     gap: 8px;
@@ -260,6 +277,7 @@ body.koyu_tema .alt_sutun h4 {
     flex: 1;
     min-width: 0;
 }
+
 .onay_kutulari {
     margin-bottom: 12px;
 }
@@ -293,6 +311,7 @@ body.koyu_tema .alt_sutun h4 {
     line-height: 1.45;
     color: #6b7280;
 }
+
 .avantaj_alani {
     max-width: 1100px;
     margin: 24px auto;
@@ -317,32 +336,44 @@ body.koyu_tema .alt_sutun h4 {
     gap: 14px;
 }
 
+.avantaj_kutulari > a {
+    min-width: 0;
+    display: block;
+}
+
 .avantaj_kutulari .kategori_kutulari {
     background-color: #ffffff;
     color: #111827;
+    width: 100%;
+    min-width: 0;
 }
+
 .avantaj_kutulari a,
 body.koyu_tema .avantaj_kutulari a,
 body.koyu_tema .avantaj_kutulari .kategori_kutulari,
 body.koyu_tema .avantaj_kutulari .kategori_kutulari span {
     color: #111827;
 }
-.bordo_kazak{
+
+.bordo_kazak {
     display: flex;
     gap: 40px;
     align-items: flex-start;
-    max-width:1200px ;
+    max-width: 1200px;
     margin: 30px auto;
     padding: 0 16px;
 }
-.urun_foto{
+
+.urun_foto {
     max-width: 520px;
     margin: 0 auto;
 }
-.bordo_radio{
+
+.bordo_radio {
     display: none;
 }
-.ana_gorsel{
+
+.ana_gorsel {
     width: 100%;
     height: 460px;
     border: 2px solid #6b1d2f;
@@ -351,24 +382,28 @@ body.koyu_tema .avantaj_kutulari .kategori_kutulari span {
     overflow: hidden;
     margin-bottom: 14px;
 }
-.ana_foto{
+
+.ana_foto {
     display: none;
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
+
 #kapak:checked ~ .ana_gorsel .gorsel_1,
 #yan:checked ~ .ana_gorsel .gorsel_2,
 #arka:checked ~ .ana_gorsel .gorsel_3,
-#yakin:checked ~ .ana_gorsel .gorsel_4{
-            display:block
+#yakin:checked ~ .ana_gorsel .gorsel_4 {
+    display: block;
 }
-.kucuk_fotolar{
+
+.kucuk_fotolar {
     display: flex;
     justify-content: center;
     gap: 12px;
 }
-.kucuk_kutu{
+
+.kucuk_kutu {
     width: 78px;
     height: 92px;
     padding: 4px;
@@ -376,43 +411,44 @@ body.koyu_tema .avantaj_kutulari .kategori_kutulari span {
     border-radius: 8px;
     background-color: #ffffff;
     cursor: pointer;
-    box-sizing:border-box;
+    box-sizing: border-box;
     overflow: hidden;
 }
-.kucuk_kutu img{
+
+.kucuk_kutu img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
 }
+
 #kapak:checked ~ .kucuk_fotolar label[for="kapak"],
 #yan:checked ~ .kucuk_fotolar label[for="yan"],
 #arka:checked ~ .kucuk_fotolar label[for="arka"],
-#yakin:checked ~ .kucuk_fotolar label[for="yakin"]{
+#yakin:checked ~ .kucuk_fotolar label[for="yakin"] {
     border: 2px solid #6b1d2f;
 }
-@media (max-width:480px){
-    .ana_gorsel{
+
+@media (max-width: 480px) {
+    .ana_gorsel {
         height: 340px;
     }
-    .kucuk_fotolar{
+
+    .kucuk_fotolar {
         gap: 8px;
         flex-wrap: wrap;
     }
-    .kucuk_kutu{
+
+    .kucuk_kutu {
         width: 66px;
         height: 78px;
     }
-}
-html,
-body {
-    overflow-x: hidden;
 }
 
 @media (max-width: 768px) {
     .ust_kisim {
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 8px;
         padding: 10px 12px;
     }
 
@@ -436,26 +472,31 @@ body {
         flex-wrap: nowrap;
         justify-content: flex-start;
         overflow-x: auto;
-        gap: 12px;
-        margin: 16px auto;
+        gap: 10px;
+        margin: 14px auto;
         padding: 0 12px 6px;
         -webkit-overflow-scrolling: touch;
     }
 
+    .kategori_alani > a {
+        flex: 0 0 135px;
+        min-width: 135px;
+    }
+
     .kategori_kutulari {
-        flex: 0 0 140px;
-        min-width: 140px;
-        padding: 12px;
+        flex: none;
+        width: 100%;
+        padding: 10px;
     }
 
     .kategori_img {
-        width: 96px;
-        height: 110px;
+        width: 88px;
+        height: 104px;
     }
 
     .avantaj_alani {
-        margin: 16px 12px;
-        padding: 12px;
+        margin: 14px 10px;
+        padding: 12px 10px 16px;
     }
 
     .avantaj_kutulari {
@@ -467,6 +508,13 @@ body {
         flex: initial;
         min-width: 0;
         width: 100%;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .avantaj_kutulari .kategori_img {
+        width: 100%;
+        height: 120px;
     }
 
     .sayfa_duzeni,
